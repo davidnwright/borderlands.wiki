@@ -94,22 +94,22 @@ When we bring technological tools to bear on the practices illustrated above, we
 In a technological sense, play can often demand an existing knowledge base than not all students have access to. We're interested in how relatively entry-level Web 2.0 tools can facilitate play for students. Any of these exercises could be "levelled up" for a more tech-ready audience (eg. creating, instead of curating, a gif collection).
 
 **Activity V**
-**Task:**
+- **Task:**
 - Segueing from the above, curate a collection of GIFs that, when taken together, tell a narrative of the student experience of technological barriers to learning.  
 
-**Instructions:**
-- Use any online GIF repository (giphy, google image search, etc) to collect 4-5 (or more! Or less! It’s play!) GIFs.
-- Assemble them in some kind of narrative order with explanatory captions (eg. "My reaction when [MRW] the google doc crashes and it didn't save.").
-- You can post these as a series of tweets (#plasticpedagogies) or post them to an existing webspace and tweet out the link (#plasticpedagogies).
+- **Instructions:**
+ - Use any online GIF repository (giphy, google image search, etc) to collect 4-5 (or more! Or less! It’s play!) GIFs.
+ - Assemble them in some kind of narrative order with explanatory captions (eg. "My reaction when [MRW] the google doc crashes and it didn't save.").
+ - You can post these as a series of tweets (#plasticpedagogies) or post them to an existing webspace and tweet out the link (#plasticpedagogies).
 
-**Emerging Questions:**
-- From whose perspective did you actually approach this task? How do you know? 
-- How does your expression of affect change when you mediate it through the GIF? (eg. Is it more extreme, more measured, more tempered by humour, etc.)
-- What insights does this offer in terms of student feedback?
-- Do those GIFs represent something different from your classroom or institutional strategy?
+- **Emerging Questions:**
+ - From whose perspective did you actually approach this task? How do you know? 
+ - How does your expression of affect change when you mediate it through the GIF? (eg. Is it more extreme, more measured, more tempered by humour, etc.)
+ - What insights does this offer in terms of student feedback?
+ - Do those GIFs represent something different from your classroom or institutional strategy?
 
 **Activity VI** 
-**Task:**
+- **Task:**
 - Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.  
 
 **Instructions:**
