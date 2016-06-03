@@ -110,13 +110,15 @@ In a technological sense, play can often demand an existing knowledge base than 
 
 **Activity VI** 
 - **Task:**
-- Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.  
+	- Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.  
 
-**Instructions:**
-- Use Facebook (or another social media platform of your preference) to create a profile. Give the person an identity, but do not use any identifying characteristics -- the goal here is your learning, not their humiliation.
-- Make several posts (new content, shared links, or something else entirely) that reflect the user’s experience in your tech world. Try to address areas of concern, frustration, lack of engagement, etc.
-- Try to reflect the process of learning this person is attempting to undergo.
+- **Instructions:**
+	- Use Facebook (or another social media platform of your preference) to create a profile. Give the person an identity, but do not use any identifying characteristics -- the goal here is your learning, not their humiliation.
+	- Make several posts (new content, shared links, or something else entirely) that reflect the user’s experience in your tech world. Try to address areas of concern, frustration, lack of engagement, etc.
+	- Try to reflect the process of learning this person is attempting to undergo.
 
-**Emerging Questions:**
-- To what extent does this exercise let you think through the experience of this person? Have you been able to identify key / significant stumbling blocks?
-- What does this profile tell us about our classroom-based practice?
+- **Emerging Questions:**
+	- To what extent does this exercise let you think through the experience of this person? Have you been able to identify key / significant stumbling blocks?
+	- What does this profile tell us about our classroom-based practice?
+
+---
