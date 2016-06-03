@@ -95,25 +95,28 @@ In a technological sense, play can often demand an existing knowledge base than 
 
 **Activity V**
 **Task:**
-	- Segueing from the above, curate a collection of GIFs that, when taken together, tell a narrative of the student experience of technological barriers to learning. 
+- Segueing from the above, curate a collection of GIFs that, when taken together, tell a narrative of the student experience of technological barriers to learning.  
+
 **Instructions:**
-	- Use any online GIF repository (giphy, google image search, etc) to collect 4-5 (or more! Or less! It’s play!) GIFs.
-	- Assemble them in some kind of narrative order with explanatory captions (eg. "My reaction when [MRW] the google doc crashes and it didn't save.").
-	- You can post these as a series of tweets (#plasticpedagogies) or post them to an existing webspace and tweet out the link (#plasticpedagogies).
+- Use any online GIF repository (giphy, google image search, etc) to collect 4-5 (or more! Or less! It’s play!) GIFs.
+- Assemble them in some kind of narrative order with explanatory captions (eg. "My reaction when [MRW] the google doc crashes and it didn't save.").
+- You can post these as a series of tweets (#plasticpedagogies) or post them to an existing webspace and tweet out the link (#plasticpedagogies).
+
 **Emerging Questions:**
 - From whose perspective did you actually approach this task? How do you know? 
 - How does your expression of affect change when you mediate it through the GIF? (eg. Is it more extreme, more measured, more tempered by humour, etc.)
 - What insights does this offer in terms of student feedback?
-	- Do those GIFs represent something different from your classroom or institutional strategy?
-	
+- Do those GIFs represent something different from your classroom or institutional strategy?
 
 **Activity VI** 
 **Task:**
-- Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.
+- Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.  
+
 **Instructions:**
-	- Use Facebook (or another social media platform of your preference) to create a profile. Give the person an identity, but do not use any identifying characteristics -- the goal here is your learning, not their humiliation.
-	- Make several posts (new content, shared links, or something else entirely) that reflect the user’s experience in your tech world. Try to address areas of concern, frustration, lack of engagement, etc.
-	- Try to reflect the process of learning this person is attempting to undergo.
+- Use Facebook (or another social media platform of your preference) to create a profile. Give the person an identity, but do not use any identifying characteristics -- the goal here is your learning, not their humiliation.
+- Make several posts (new content, shared links, or something else entirely) that reflect the user’s experience in your tech world. Try to address areas of concern, frustration, lack of engagement, etc.
+- Try to reflect the process of learning this person is attempting to undergo.
+
 **Emerging Questions:**
-	- To what extent does this exercise let you think through the experience of this person? Have you been able to identify key / significant stumbling blocks?
+- To what extent does this exercise let you think through the experience of this person? Have you been able to identify key / significant stumbling blocks?
 - What does this profile tell us about our classroom-based practice?
