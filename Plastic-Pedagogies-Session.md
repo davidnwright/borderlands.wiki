@@ -86,7 +86,7 @@ In this instance, we are also thinking about prototyping as a form of repair, no
 
 **Section 3: Playing - 25 minutes**
 
-WE NEED
+WE NEED:
 - DIGITAL DEVICES (MIN 1 PER GROUP, GROUP ACCORDINGLY)
 
 When we bring technological tools to bear on the practices illustrated above, we might be able to stretch things. Play is different than a game. Play has no formal rules, is open to all (usually outside linguistic, racial, gendered boundaries), has no beginning or end beyond the impetus of the individuals in the sandbox. Play can also be extended to other forms of life--animals, birds, trees all might be called "playful" as we engage with them.
