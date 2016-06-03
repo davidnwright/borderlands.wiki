@@ -2,7 +2,7 @@
 
 **Session Hashtag: #plasticpedagogies #FofL16**
 
-David N. Wright (@davidnwright)
+David N. Wright (@davidnwright)  
 Brenna Clarke Gray (@brennacgray)
 
 **Session Rubric: Mapping / Building / Playing**
