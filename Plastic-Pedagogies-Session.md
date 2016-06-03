@@ -1,6 +1,11 @@
-Plastic Pedagogies: Design Thinking and Prototyping as Classroom Practice
+**Plastic Pedagogies: Design Thinking and Prototyping as Classroom Practice**
 
-Session Rubric: Mapping / Building / Playing
+**Session Hashtag: #plasticpedagogies #FofL16**
+
+David N. Wright (@davidnwright)
+Brenna Clarke Gray (@brennacgray)
+
+**Session Rubric: Mapping / Building / Playing**
 
 Break the session into 3 parts, 25 minutes each, leaving 15 minutes for questions at the end.
 
@@ -82,14 +87,33 @@ In this instance, we are also thinking about prototyping as a form of repair, no
 **Section 3: Playing - 25 minutes**
 
 WE NEED
-- ENERGY TO SEE THIS THROUGH
+- DIGITAL DEVICES (MIN 1 PER GROUP, GROUP ACCORDINGLY)
 
 When we bring technological tools to bear on the practices illustrated above, we might be able to stretch things. Play is different than a game. Play has no formal rules, is open to all (usually outside linguistic, racial, gendered boundaries), has no beginning or end beyond the impetus of the individuals in the sandbox. Play can also be extended to other forms of life--animals, birds, trees all might be called "playful" as we engage with them.
 
-Activity 5 - segueying from the above, make a GIF that represents three technological barriers to learning for students.
-- do those GIFs represent something different from your classroom or institutional strategy?
+In a technological sense, play can often demand an existing knowledge base than not all students have access to. We're interested in how relatively entry-level Web 2.0 tools can facilitate play for students. Any of these exercises could be "levelled up" for a more tech-ready audience (eg. creating, instead of curating, a gif collection).
 
-Activity 6 - make a facebook profile of your most frustrated student...
-- what does this profile tell us about our classroom-based practice?
+**Activity V**
+**Task:**
+	- Segueing from the above, curate a collection of GIFs that, when taken together, tell a narrative of the student experience of technological barriers to learning. 
+**Instructions:**
+	- Use any online GIF repository (giphy, google image search, etc) to collect 4-5 (or more! Or less! It’s play!) GIFs.
+	- Assemble them in some kind of narrative order with explanatory captions (eg. "My reaction when [MRW] the google doc crashes and it didn't save.").
+	- You can post these as a series of tweets (#plasticpedagogies) or post them to an existing webspace and tweet out the link (#plasticpedagogies).
+**Emerging Questions:**
+- From whose perspective did you actually approach this task? How do you know? 
+- How does your expression of affect change when you mediate it through the GIF? (eg. Is it more extreme, more measured, more tempered by humour, etc.)
+- What insights does this offer in terms of student feedback?
+	- Do those GIFs represent something different from your classroom or institutional strategy?
+	
 
-Activity 7 - how do we tell the difference between being open as in sharing stuff about oneself and open as in exchangeable and reusable.
+**Activity VI** 
+**Task:**
+- Make an anonymized facebook profile of your most frustrated student, faculty member, team member, or employee: someone who works with you in some capacity of EdTech and is experiencing frustration.
+**Instructions:**
+	- Use Facebook (or another social media platform of your preference) to create a profile. Give the person an identity, but do not use any identifying characteristics -- the goal here is your learning, not their humiliation.
+	- Make several posts (new content, shared links, or something else entirely) that reflect the user’s experience in your tech world. Try to address areas of concern, frustration, lack of engagement, etc.
+	- Try to reflect the process of learning this person is attempting to undergo.
+**Emerging Questions:**
+	- To what extent does this exercise let you think through the experience of this person? Have you been able to identify key / significant stumbling blocks?
+- What does this profile tell us about our classroom-based practice?
