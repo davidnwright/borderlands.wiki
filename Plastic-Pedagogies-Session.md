@@ -25,7 +25,7 @@ The idea here is to figure out what we want by mapping some paths and seeing how
 - **Task:**
 	- **Using a red pen:** Chart a way through the map to any one "tourist" destination using only the information you have at hand and imagining yourself as someone who cannot speak English (no using the internet, no reading beyond phonic nonsense--you may use yr own knowledge of the locale).
 	- **Using a blue pen:** Chart a way through the map to a different "tourist" destination using whatever method you like (use internet to identify routes, the attraction, etc.).
-	- **Using a green pen:** Chart a way through the map to "any" destination you thinking is interesting using one of the above parameters (but not both).
+	- **Using a green pen:** Chart a way through the map to "any" destination you think is interesting using one of the above parameters (but not both).
 - **Emerging Questions:**
 	- How was your initial destination discussed and decide upon? What political machinations occurred in your group (ie: who took charge and why)? How might this exercise be helpful in the classroom?
 	- How did the destination shift when the second parameter was added? Did it shift? Why? Why not? How might this exercise be helpful in the classroom?
